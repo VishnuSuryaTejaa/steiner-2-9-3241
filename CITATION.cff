@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these designs or programs, please cite this note."
+title: "A cyclic Steiner system S(2,9,3241), and six further orders for block size 9 that follow from known designs"
+authors:
+  - given-names: "Vishnu Surya Teja"
+    family-names: "Veeraganti"
+date-released: "2026-12-24"
+url: "https://github.com/VishnuSuryaTejaa/steiner-2-9-3241"
+license: "CC-BY-4.0"
+keywords:
+  - "Steiner system"
+  - "balanced incomplete block design"
+  - "difference family"
+  - "block size 9"

@@ -1,0 +1,12 @@
+# S(2,9,3241): seven starter blocks C1..C7 in Z_3241 (3241 = 7*463); point labels are the residues 0..3240
+# multiplier group <163> of order 21 in Z_3241^*; 771 = 163^3 has order 7, 947 = 163^7 has order 3
+# C1 = {0,463} + 541*<771> is fixed by 771 (orbit of 3 base blocks); Ci = {x,y,z}*<947> (i = 2..7) is fixed by 947 (orbits of 7)
+# base blocks: 163^j * Ci mod 3241 (0 <= j < 21), 3 + 6*7 = 45 distinct blocks, a (Z_3241,9,1) difference family
+# blocks of the design: the 45*3241 = 145845 translates of the base blocks
+0,463,541,800,870,1010,1115,2263,3124
+235,336,566,574,849,1237,1438,2157,2331
+266,310,630,1051,1112,1880,2345,2390,2980
+313,1409,1448,1480,1847,2210,2272,2425,2801
+354,788,806,1415,1472,1647,1663,1843,2976
+160,647,1382,1703,1964,2434,2469,2631,2815
+61,138,333,510,974,1046,1934,2057,2670

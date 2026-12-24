@@ -1,0 +1,157 @@
+# Output of sh reproduce.sh, run on Google Colab on 24 December 2026 (Python 3.13.18, numpy 2.4.6).
+== S(2,9,3241)
+difference family: ok; base blocks: 45 ; blocks: 145845 ; SHA-256: 7db91aa5de2f92f49500e3a3173b43c0981b3dc12d8a705d220748ae2343e81e
+file: S-2-9-3241.txt
+SHA-256: 7db91aa5de2f92f49500e3a3173b43c0981b3dc12d8a705d220748ae2343e81e
+v = 3241  k = 9  blocks = 145845  expected v(v-1)/(k(k-1)) = 145845
+PASS
+== S(2,9,1449)
+base blocks: 20 fifth roots of unity mod 181: [1, 42, 59, 125, 135]
+difference check: all elements outside H exactly once: True | none inside H: True
+points: 1449 blocks: 29141 expected b = v(v-1)/72 = 29141
+pair check: every pair of distinct points in exactly one block: True | min 1 max 1
+distinct blocks: 29141
+SHA-256 of the rebuilt block list (labels zero-padded to 4 digits, sorted, one block per line): e91c6550b2b3e1fd9944121f2f783b9bc49ccb59b060ba6c52aec871d729c989
+file SHA-256: e91c6550b2b3e1fd9944121f2f783b9bc49ccb59b060ba6c52aec871d729c989 | identical to the rebuilt list: True
+file blocks: 29141 | same block set as rebuilt design: True
+file: S-2-9-1449.txt
+SHA-256: e91c6550b2b3e1fd9944121f2f783b9bc49ccb59b060ba6c52aec871d729c989
+v = 1449  k = 9  blocks = 29141  expected v(v-1)/(k(k-1)) = 29141
+PASS
+== S(2,9,1521), Greig 1998
+selftest: R1737 found by the search, R873 and R1737 pass, an altered family fails
+F_169 = F_13[y]/(y^2+y+2), primitive element g = y
+Greig's data (q = 169, gammas 30, 11, 5): a relative difference family over GF(9) x GF(169); its 21 base blocks are those of Lemma 9q with g = y, (c1,c2,c3) = (y^11,y^30,y^5) = 4+10y 5+9y 7+12y
+triples (c1,c2,c3) satisfying the hypothesis of Lemma 9q: 128
+21 base blocks, relative difference family: True
+blocks: 32110 every pair once: True
+SHA-256 d8225bc7ea5bd91d7537b1f46c619569a7bb1e25b61914af097c58f800cb9c42 S-2-9-1521-blocks.txt
+file: S-2-9-1521-blocks.txt
+SHA-256: d8225bc7ea5bd91d7537b1f46c619569a7bb1e25b61914af097c58f800cb9c42
+v = 1521  k = 9  blocks = 32110  expected v(v-1)/(k(k-1)) = 32110
+PASS
+== S(2,9,433), S(2,9,937) and S(2,9,1009)
+q = 433: B evenly distributed; x = 5^36 = 64 (order 12); 6 base blocks form a (Z_433,9,1) difference family; 2598 blocks, every pair once; SHA-256 of the block list 01066bcbf120b7959487d27ce5fbff06b19cf77546706d784bab19949122a947
+    0,1,5,57,110,145,248,267,347
+    0,64,112,125,184,187,201,284,320
+    0,85,129,199,206,240,277,307,423
+    0,29,163,179,194,205,226,244,408
+    0,28,40,124,130,132,175,198,292
+    0,60,69,93,115,142,221,375,395
+q = 937: B evenly distributed; x = 5^36 = 781 (order 26); 13 base blocks form a (Z_937,9,1) difference family; 12181 blocks, every pair once; SHA-256 of the block list 359d04e05180db2bf343cf2e168c2eff2a8ba779d58509fe1f3f60fb7da3baba
+    0,1,5,265,328,587,773,828,866
+    0,138,157,254,285,367,769,781,825
+    0,23,516,606,667,807,842,909,911
+    0,86,101,160,308,603,620,765,892
+    0,173,339,461,569,596,639,676,728
+    0,185,233,251,425,525,575,724,746
+    0,187,195,198,227,252,433,556,749
+    0,33,42,194,281,405,501,812,853
+    0,7,203,474,536,552,657,760,923
+    0,79,92,190,310,439,578,714,782
+    0,119,344,364,640,721,755,794,854
+    0,176,282,373,419,682,757,767,901
+    0,47,226,284,426,654,843,907,931
+q = 1009: B evenly distributed; x = 11^36 = 670 (order 28); 14 base blocks form a (Z_1009,9,1) difference family; 14126 blocks, every pair once; SHA-256 of the block list 8257bacba3f26cb8f84efbcff7eb40a7a9e5fcfe053074ae1d8fb5c9805dd062
+    0,1,11,99,251,497,545,700,944
+    0,20,307,670,676,745,824,846,901
+    0,157,283,288,704,771,863,888,904
+    0,53,241,254,280,477,659,927,971
+    0,30,195,555,597,668,746,774,935
+    0,365,426,489,538,573,870,929,963
+    0,247,372,459,490,707,714,882,886
+    0,14,17,114,328,375,469,675,794
+    0,9,218,237,291,299,431,705,807
+    0,138,196,233,377,548,764,875,985
+    0,21,64,150,317,340,641,724,893
+    0,500,502,609,645,760,775,953,982
+    0,12,72,298,343,394,624,664,822
+    0,354,631,767,817,835,887,920,977
+== TD(10,90) rebuilt from Rosin, arXiv:2611.16299, Section 11
+K is a field of order 81: PASS
+alpha = -beta, beta has order 10, alpha has order 5: PASS
+Rosin, Section 11: the 8100 rows form an OA(8100,10,90,2), so 8 MOLS of order 90 and a TD(10,90): PASS
+ALL PASS
+== general checker
+-- S-2-9-433-checkdf.txt
+v = 433 | base blocks: 6 | total blocks: 2598 | expected v(v-1)/(k(k-1)) = 2598
+every pair of distinct points in exactly one block: True | min 1 max 1
+SHA-256 of the block list (labels = point codes, zero-padded, sorted): 5296670361f03bea18694621031f31f071de85e12c9bb0e84e640cdc753876ad
+PASS
+-- S-2-9-937-checkdf.txt
+v = 937 | base blocks: 13 | total blocks: 12181 | expected v(v-1)/(k(k-1)) = 12181
+every pair of distinct points in exactly one block: True | min 1 max 1
+SHA-256 of the block list (labels = point codes, zero-padded, sorted): 84be892a52cbc9a5ca6635add605fc93e344b5df601e97bc52a8368b83138f51
+PASS
+-- S-2-9-1009-checkdf.txt
+v = 1009 | base blocks: 14 | total blocks: 14126 | expected v(v-1)/(k(k-1)) = 14126
+every pair of distinct points in exactly one block: True | min 1 max 1
+SHA-256 of the block list (labels = point codes, zero-padded, sorted): 8257bacba3f26cb8f84efbcff7eb40a7a9e5fcfe053074ae1d8fb5c9805dd062
+PASS
+-- S-2-9-1449-checkdf.txt
+v = 1449 | base blocks: 20 | total blocks: 29141 | expected v(v-1)/(k(k-1)) = 29141
+every pair of distinct points in exactly one block: True | min 1 max 1
+SHA-256 of the block list (labels = point codes, zero-padded, sorted): e91c6550b2b3e1fd9944121f2f783b9bc49ccb59b060ba6c52aec871d729c989
+PASS
+-- S-2-9-1521-checkdf.txt
+v = 1521 | base blocks: 21 | total blocks: 32110 | expected v(v-1)/(k(k-1)) = 32110
+every pair of distinct points in exactly one block: True | min 1 max 1
+SHA-256 of the block list (labels = point codes, zero-padded, sorted): d8225bc7ea5bd91d7537b1f46c619569a7bb1e25b61914af097c58f800cb9c42
+PASS
+-- S-2-9-3241-checkdf.txt
+v = 3241 | base blocks: 45 | total blocks: 145845 | expected v(v-1)/(k(k-1)) = 145845
+every pair of distinct points in exactly one block: True | min 1 max 1
+SHA-256 of the block list (labels = point codes, zero-padded, sorted): 7db91aa5de2f92f49500e3a3173b43c0981b3dc12d8a705d220748ae2343e81e
+PASS
+== general checker on copies with one point altered (each must print FAIL)
+v = 1449 | base blocks: 20 | total blocks: 29141 | expected v(v-1)/(k(k-1)) = 29141
+every pair of distinct points in exactly one block: False | min 0 max 2
+SHA-256 of the block list (labels = point codes, zero-padded, sorted): 5596c6981cae1bb2d8515d177ac31e71ef72acb22b0e926da4bcc4eb89525ba6
+FAIL
+v = 3241 | base blocks: 45 | total blocks: 145845 | expected v(v-1)/(k(k-1)) = 145845
+every pair of distinct points in exactly one block: False | min 0 max 2
+SHA-256 of the block list (labels = point codes, zero-padded, sorted): 2a9782fdcec4ae7fc400ec4c4b458b33b440ff4248bdcd656d16dff94f524023
+FAIL
+== scan of two recursions over the undecided orders (Section 6.1)
+orders of Table 3 with at least one route: 12 of 57
+TD(10,10)   N(10) >= 2   not known  routes: 793 = T9(10,9,1), fillers 81,73
+TD(10,46)   N(46) >= 4   not known  routes: 3385 = T9(46,9,1), fillers 369,73; 3393 = T9(46,10,1), fillers 369,81; 3601 = T9(46,36,1), fillers 369,289
+TD(10,55)   N(55) >= 6   not known  routes: 4033 = T9(55,9,1), fillers 441,73; 4401 = T9(55,55,1), fillers 441,441
+TD(10,56)   N(56) >= 7   not known  routes: 4401 = D(56), w=1, fillers 441
+TD(10,91)   N(91) >= 7   not known  routes: 6625 = T9(91,9,1), fillers 729,73
+TD(10,126)  N(126) >= 6   not known  routes: 9505 = T9(126,54,1), fillers 1009,433
+TD(10,161)  N(161) >= 7   not known  routes: 12529 = T9(161,116,9), fillers 1297,937
+TD(10,170)  N(170) >= 6   not known  routes: 12529 = T9(170,35,9), fillers 1369,289
+TD(10,190)  N(190) >= 6   not known  routes: 14553 = T9(190,109,1), fillers 1521,873; 14689 = T9(190,126,1), fillers 1521,1009; 15049 = T9(190,171,1), fillers 1521,1369
+orders of Table 3 that follow from a known master: none
+== checksums
+README.md: OK
+S-2-9-1009-checkdf.txt: OK
+S-2-9-1449-base.txt: OK
+S-2-9-1449-checkdf.txt: OK
+S-2-9-1449.txt: OK
+S-2-9-1521-checkdf.txt: OK
+S-2-9-1521-starters.txt: OK
+S-2-9-3241-base.txt: OK
+S-2-9-3241-checkdf.txt: OK
+S-2-9-3241-starters.txt: OK
+S-2-9-3241.txt: OK
+S-2-9-433-checkdf.txt: OK
+S-2-9-937-checkdf.txt: OK
+build1521.py: OK
+build3241.py: OK
+check1449.py: OK
+checkdf.py: OK
+checkeds.py: OK
+checktd.py: OK
+reproduce.sh: OK
+search/analyze_cyclic.py: OK
+search/brute9q.py: OK
+search/brute9q_log.txt: OK
+search/km5.cpp: OK
+search/make_data.py: OK
+search/scan_recursions.py: OK
+search/search9q.py: OK
+verify_blocklist.py: OK
+S-2-9-1521-blocks.txt: SHA-256 d8225bc7ea5bd91d7537b1f46c619569a7bb1e25b61914af097c58f800cb9c42, as printed in the paper: PASS
+# exit status 0

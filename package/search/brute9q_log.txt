@@ -1,0 +1,32 @@
+Output of brute9q.py (Proposition 8 of the paper), run on Google Colab on 23 December 2026.
+md5 of brute9q.py: 7b0a431b2ef35c41f3014dfa4b880ed0 (search9q.py must be in the same folder)
+Commands: python3 brute9q.py 17; python3 brute9q.py 25; python3 brute9q.py 97; python3 brute9q.py 113
+(q = 97 is the control: Kovaľ-Hetman's R873 has this shape; only the first 10 of its 32 solutions are printed.)
+
+7b0a431b2ef35c41f3014dfa4b880ed0  brute9q.py
+q = 17 (p = 17, s^2 = None), primitive element code 3, shape ['01', '02', '10', '20'], N = 8
+candidates (a_2, a_3, a_4): 4096; with five sets of four distinct nonzero logs: 432
+solutions: 0  (0.1 s)
+period-subgroup orders of the T' found: {}
+q = 25 (p = 5, s^2 = 2), primitive element code 7, shape ['01', '02', '10', '20'], N = 12
+candidates (a_2, a_3, a_4): 13824; with five sets of four distinct nonzero logs: 4320
+solutions: 0  (0.5 s)
+period-subgroup orders of the T' found: {}
+q = 97 (p = 97, s^2 = None), primitive element code 5, shape ['01', '02', '10', '20'], N = 48
+candidates (a_2, a_3, a_4): 884736; with five sets of four distinct nonzero logs: 652912
+solutions: 32  (83.7 s)
+period-subgroup orders of the T' found: {1: 32}
+  a = (1, 22, 19, 30)  T' = [0, 2, 4, 30, 32, 34, 36, 38, 40, 42, 44, 46]
+  a = (1, 22, 19, 67)  T' = [0, 2, 4, 30, 32, 34, 36, 38, 40, 42, 44, 46]
+  a = (1, 22, 30, 19)  T' = [0, 2, 4, 30, 32, 34, 36, 38, 40, 42, 44, 46]
+  a = (1, 22, 30, 78)  T' = [0, 2, 4, 30, 32, 34, 36, 38, 40, 42, 44, 46]
+  a = (1, 22, 42, 46)  T' = [0, 2, 4, 6, 8, 10, 12, 38, 40, 42, 44, 46]
+  a = (1, 22, 42, 51)  T' = [0, 2, 4, 6, 8, 10, 12, 38, 40, 42, 44, 46]
+  a = (1, 22, 46, 42)  T' = [0, 2, 4, 6, 8, 10, 12, 38, 40, 42, 44, 46]
+  a = (1, 22, 46, 55)  T' = [0, 2, 4, 6, 8, 10, 12, 38, 40, 42, 44, 46]
+  a = (1, 22, 51, 42)  T' = [0, 2, 4, 6, 8, 10, 12, 38, 40, 42, 44, 46]
+  a = (1, 22, 51, 55)  T' = [0, 2, 4, 6, 8, 10, 12, 38, 40, 42, 44, 46]
+q = 113 (p = 113, s^2 = None), primitive element code 3, shape ['01', '02', '10', '20'], N = 56
+candidates (a_2, a_3, a_4): 1404928; with five sets of four distinct nonzero logs: 1084464
+solutions: 0  (160.1 s)
+period-subgroup orders of the T' found: {}
