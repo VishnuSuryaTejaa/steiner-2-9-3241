@@ -8,13 +8,14 @@ In a Steiner system S(2,9,v) every pair of the v points lies in exactly one bloc
 | design | blocks | status |
 |---|---|---|
 | S(2,9,3241), cyclic | 145,845 | new to our knowledge: 3241 was on the list of undecided orders (Abel, Bluskov and Greig, Australas. J. Combin. 30 (2004), Table 2) |
-| S(2,9,1449) | 29,141 | explicit, found independently; Buratti and Zuanni gave an S(2,9,1449) in 1998; not claimed new |
+| S(2,9,1449) | 29,141 | explicit, found independently; an S(2,9,1449) also follows from the construction of Buratti and Zuanni (1998) with the corrected family of their addendum (2000), checked by Kovaľ and Hetman; not claimed new |
 | S(2,9,1521) | 32,110 | Greig's design (J. Combin. Math. Combin. Comput. 27 (1998), Theorem 4.6, q = 169), rebuilt from his printed data; not new |
 | S(2,9,433), S(2,9,937), S(2,9,1009), cyclic | 2,598, 12,181 and 14,126 | from evenly distributed sets in the SageMath designs database; not new |
 
 The orders 4321, 6913, 13753, 13833, 13969 and 15057 follow from these designs, the standard S(2,9,721) and
 S(2,9,801) of Section 4 of the paper, and known transversal designs, by a standard recursion (Lemma 3 of the
-paper); those six designs are not built here.
+paper); those six designs are not built here. Kovaľ and Hetman have since built S(2,9,4321) and S(2,9,6913)
+explicitly, in version 1.1 of their record (Zenodo doi:10.5281/zenodo.25601105).
 
 ## Point labels and file format
 
@@ -81,7 +82,8 @@ In December 2026 `sh reproduce.sh` ran to the end without error on Google Colab 
 check printed PASS (the check of 433, 937 and 1009 prints its results instead), both altered copies printed FAIL, every checksum in `SHA256SUMS` matched, and the SHA-256
 of `S-2-9-1521-blocks.txt` was the one printed in the paper. The output of the last run is in
 `reproduce_log.txt`. That run came before the log was added to `SHA256SUMS`, so a new run also
-prints `reproduce_log.txt: OK`.
+prints `reproduce_log.txt: OK`. For version 1.1 of the note, only this README changed among the files listed in
+`SHA256SUMS`, and its line there was updated.
 
 The transversal designs used for v = 4321 and v = 6913 are eight MOLS of order 54 (Abel, Janiszczak and
 Staszewski, Des. Codes Cryptogr. 93 (2025) 3565-3573), or nine (Rosin, arXiv:2611.16299, a preprint), and
