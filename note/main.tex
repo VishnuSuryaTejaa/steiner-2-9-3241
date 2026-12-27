@@ -6,6 +6,7 @@
 \usepackage{amssymb,booktabs,hyperref}
 \hypersetup{pdftitle={A cyclic Steiner system S(2,9,3241), and six further orders for block size 9 that follow from known designs}, pdfauthor={Vishnu Surya Teja Veeraganti}}
 \emergencystretch=2em
+\raggedbottom
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -21,7 +22,7 @@
 \title[A cyclic $S(2,9,3241)$ and six further orders]{A cyclic Steiner system \texorpdfstring{$S(2,9,3241)$}{S(2,9,3241)}, and six further orders for block size~9 that follow from known designs}
 \author{Vishnu Surya Teja Veeraganti}
 \thanks{ORCID iD: \url{https://orcid.org/0009-0009-0493-2765}}
-\date{Version~1.1, 25 December 2026; version~1.0, 24 December 2026}
+\date{Version~1.2, 27 December 2026; version~1.1, 25 December 2026; version~1.0, 24 December 2026}
 \subjclass[2020]{05B05, 05B10}
 \keywords{Steiner system, balanced incomplete block design, block size 9, difference family}
 
@@ -35,10 +36,12 @@ that six further orders on that list, $4321$, $6913$, $13753$, $13833$, $13969$ 
 designs and recursions already in the literature. This answers two questions of Kova\v{l} and Hetman.
 Buratti and Zuanni announced an $S(2,9,1449)$ in 1998, and their addendum of 2000 corrects the construction for
 this order, as Kova\v{l} and Hetman pointed out. Greig gave an $S(2,9,1521)$ in 1998. With known
-transversal designs, a standard recursion used by Du in 1994 then gives the four larger orders. A cyclic
-$S(2,9,433)$ is known, and the same recursion with recently found mutually orthogonal Latin squares of
-orders $54$ and $90$ gives $4321$ and $6913$. We give explicit systems $S(2,9,1449)$, $S(2,9,433)$ and
-$S(2,9,937)$, and we check Greig's $S(2,9,1521)$. The explicit designs were checked by computer; the designs of
+transversal designs, a standard recursion then gives the four larger orders. Du gave these constructions in
+1994, but his $S(2,9,1449)$ was built from a flawed design of order~$153$; the recursion is also in Greig's
+paper of 2001, which Du cites as a preprint. A cyclic $S(2,9,433)$ is known, and the same recursion with recently found mutually orthogonal
+Latin squares of orders $54$ and $90$ gives $4321$ and $6913$. We give explicit systems $S(2,9,1449)$,
+$S(2,9,433)$ and $S(2,9,937)$, of orders for which systems were already known, and we check Greig's
+$S(2,9,1521)$. The explicit designs were checked by computer; the designs of
 orders $4321$ to $15057$ follow from the recursion and were not built here. Kova\v{l} and Hetman have since
 built those of orders $4321$ and $6913$. To our knowledge, $57$ orders remain undecided for block size~$9$.
 \end{abstract}
@@ -85,14 +88,34 @@ construction gives an $S(2,9,1449)$ (see Section~\ref{sec:1449}). The
 four larger orders appear, obtained by the recursions used here, in~\cite[Table~2]{Du94}. Du obtained his own
 $S(2,9,1449)$ as $T_9(19,10,1)$ (Lemma~\ref{lem:T9} below) from an $S(2,9,153)$, which he took from Appendix~I
 of Hall's book~\cite{Hall86} (see~\cite[Lemma~3.1 and Corollary~3.9]{Du94}). Greig~\cite[Remark~12.7]{Gr01}
-observed that this design of order $153$ is flawed and that this affects results of~\cite{Du94}; the order
-$153$ is still undecided. The $91$ orders of~\cite[Table~2]{ABG04} are exactly those that are still open
-in~\cite[Tables~F.7 and~F.8]{Gr01}, so the four orders were presumably left open there together with the other
-results of~\cite{Du94} that the flawed design affects. With the
-$S(2,9,1449)$ of~\cite{BZ98} as corrected in its addendum, or with the one of Section~\ref{sec:1449}, the
-constructions of~\cite[Table~2]{Du94} for these four orders no longer
-depend on the order~$153$. The construction of $15057$ also needs an $S(2,9,1521)$, which was given by
-Greig~\cite[Theorem~4.6]{Gr98}; see Section~\ref{sec:1521}.
+observed that this design of order $153$ is flawed and that he saw no way to correct it. He added that the flaw
+affects~\cite{Du94} and an earlier paper of Du and Zhu~\cite{DZ90}, which contain no further valid designs, but
+that he learned from~\cite{DZ90} the power of non-constant weightings in Wilson's fundamental construction. The
+order $153$ is still undecided. So Du's own $S(2,9,1449)$ is not valid, and neither is his derivation of the
+four orders as written, as Kova\v{l} and Hetman~\cite{Kov26b} note.
+
+In Greig's notation, $t\in A(9)$ means that an $S(2,9,72t+1)$ exists, $t\in B(9)$ that an $S(2,9,72t+9)$
+exists, and $t\in C(9)$ that a $9$-GDD of type $9^{8t+1}$ exists; $C(9)\subseteq B(9)$
+by~\cite[Theorem~2.1]{Gr01}. The four orders ($t=191$ and $194$ in $A(9)$, $t=192$ and $209$ in $B(9)$) are
+marked unconstructed in~\cite[Tables~A.7 and~A.8]{Gr01}, and so is $t=20$ in $B(9)$, the order $1449$. In the
+update section of~\cite{Gr01}, Theorem~12.6 counts $t=20$ in $B(9)$ as settled, citing~\cite{BZ98},
+and~\cite[Table~F.8]{Gr01} marks $20$ as now constructed. Even so, the four orders are still open
+in~\cite[Tables~F.7 and~F.8]{Gr01}, which list the current unconstructed cases, and the $91$ orders
+of~\cite[Table~2]{ABG04} are exactly those that are still open in these two tables.
+
+With the $S(2,9,1449)$ of~\cite{BZ98} as corrected in its addendum, or with the one of Section~\ref{sec:1449},
+the constructions of~\cite[Table~2]{Du94} for these four orders no longer depend on the order~$153$; Kova\v{l}
+and Hetman~\cite{Kov26b} confirmed that none of the other ingredients uses the design of order $153$. The
+construction of $15057$ also needs an $S(2,9,1521)$, which was given by Greig~\cite[Theorem~4.6]{Gr98}; see
+Section~\ref{sec:1521}. In fact, as Kova\v{l} and Hetman~\cite{Kov26b} pointed out, every filler for these four
+orders was already recorded in~\cite{Gr01}. There $1449$ is counted in Theorem~12.6, and $721$, $801$, $937$
+and $1521$ are listed as constructed: $721$ by a construction of that paper, $801$ and $1521$
+by~\cite[Theorem~4.6]{Gr98}, and $937$ by~\cite{Gr90} (see Section~\ref{sec:six}). The recursion is
+in~\cite{Gr01} as well, a paper that Du~\cite{Du94} cites as a preprint. In the notation
+of~\cite[Table~4.4]{Gr01}, the four constructions are those with
+code~p and parameters $(m,n)=(20,10)$ and $(20,13)$, with code~q and $(m,n)=(20,11)$, and with code~n and
+$(m,n)=(21,20)$; they give $13753$, $13969$, $13833$ and $15057$, in this order. So once $t=20$ is in $B(9)$,
+the four orders follow by constructions of~\cite{Gr01} itself, although Greig's tables do not record this.
 
 Second, Kova\v{l} and Hetman observed that $433$ is not on the list, that they had no explicit $S(2,9,433)$,
 and that one would give $4321$ and $6913$ by Lemma~\ref{lem:T9}. Greig~\cite[Lemma~3.7]{Gr00} lists $433$
@@ -109,9 +132,10 @@ $S(2,9,3241)$ and for orders of~\cite[Table~2]{ABG04} settled after 2004: in~\ci
 in the bibliographies of~\cite{CFW17,WFW21,H25a,H25b,KH26}, in zbMATH Open, arXiv, Zenodo and Crossref, in web
 searches for ``$S(2,9,3241)$'' and ``$(3241,9,1)$'', in Kr\v{c}adinac's online table of Steiner systems and in
 Hetman's public repository of designs. We did not see the full texts of~\cite{Ab96}, \cite{ABG02},
-\cite{BZ98}, \cite{Bu95}, \cite{CD07} and~\cite{WFW21}: we know~\cite{BZ98} and~\cite{WFW21} from their
-abstracts (and the reference list of~\cite{WFW21} deposited with Crossref), and~\cite{Bu95} from its review in
-zbMATH Open (Zbl 0814.05012). Beyond its abstract, what we say about~\cite{BZ98} and its addendum comes from
+\cite{BZ98}, \cite{Bu95}, \cite{CD07}, \cite{DZ90}, \cite{Gr90} and~\cite{WFW21}: we know~\cite{BZ98}
+and~\cite{WFW21} from their abstracts (and the reference list of~\cite{WFW21} deposited with Crossref);
+\cite{Bu95} from its review in zbMATH Open (Zbl~0814.05012); \cite{DZ90} from~\cite{Gr01}, \cite{Du94} and
+zbMATH Open (Zbl~0748.05016); and~\cite{Gr90} from~\cite{Gr01}. Beyond its abstract, what we say about~\cite{BZ98} and its addendum comes from
 Kova\v{l} and Hetman~\cite{Kov26,KH26b}. We read~\cite{CFW17} and~\cite{AJS25} in their arXiv versions. This is absence
 of evidence only.
 
@@ -163,7 +187,8 @@ $1$-rotational over $G$.
 
 We use the following standard recursion, an instance of Wilson's fundamental
 construction~\cite[F.C.~3.1]{W74}. It is the case of~\cite[Lemma~3.8]{Du94} in which Du's parameter $q$ is
-$0$ or $1$, and we state it as in~\cite[Lemma~3]{KH26}.
+$0$ or $1$ and his $u$ is at least~$1$, and every instance of it is one of Greig's seven constructions
+in~\cite[Table~4.4]{Gr01}, taken with block size~$9$. We state it as in~\cite[Lemma~3]{KH26}.
 
 \begin{lemma}\label{lem:T9}
 Let a $\TD(10,Q)$ exist, let $1\le A\le Q$ and $w\in\{1,9\}$. If an $S(2,9,8Q+w)$ and an $S(2,9,8A+w)$ exist,
@@ -179,7 +204,8 @@ construction $D(q)$ of~\cite[Lemma~4]{KH26}: delete the points of one block of a
 blocks have $9$ or $10$ points, and giving every point weight~$8$ as above yields a $9$-GDD of type
 $(8(q-1))^{10}$; adding $w\in\{1,9\}$ points and filling the groups with copies of an $S(2,9,8(q-1)+w)$ as
 for $T_9$ (for $w=9$ the added points form a block of each copy, and this block is taken once) gives an
-$S(2,9,80(q-1)+w)$.
+$S(2,9,80(q-1)+w)$. Every instance of $D(q)$ is one of Greig's constructions Ba, BB and BC
+in~\cite[Table~4.6]{Gr01}, taken with block size~$9$.
 
 The next lemma is the case of $9$-GDDs of type $9^q$ (Greig's $\mathrm{GD}(9,1,9)$) of a construction of
 Greig~\cite[Theorem~3.3 and Table~1]{Gr98}, in our notation; it is also the case $p=9$, $\lambda=1$
@@ -307,14 +333,21 @@ MOLS of order $90$ of Rosin~\cite[Section~11]{Ros26}. The fillers exist:
 \item $S(2,9,1449)$: Buratti and Zuanni~\cite{BZ98}, with the corrected family of their addendum (checked by
 Kova\v{l} and Hetman~\cite{Kov26,KH26b}). An explicit one, checked by computer, is in
 Section~\ref{sec:1449}, so the proof does not depend on~\cite{BZ98}.
-\item $S(2,9,1521)$: Greig~\cite[Theorem~4.6 and Table~A.5]{Gr98}; see Section~\ref{sec:1521}.
+\item $S(2,9,1521)$: Greig~\cite[Theorem~4.6 and Table~A.5]{Gr98}, also listed in~\cite{Gr01} ($t=21$ in
+$C(9)$, hence in $B(9)$; see Tables~A.8 and~A.9 and Lemma~6.13 there); see Section~\ref{sec:1521}.
 \item $S(2,9,433)$: Greig~\cite[Lemma~3.7]{Gr00}, who attributes $433$ and $577$ together to constructions
-by Abel~\cite{Ab96} and Buratti~\cite{Bu95}. Explicit cyclic systems $S(2,9,433)$ and
-$S(2,9,937)$ are in Section~\ref{sec:433}.
-\item $S(2,9,721)$: \cite[Lemma~5]{KH26}: $\AG(2,9)$ minus a point is inflated by a $\TD(9,9)$ to a $9$-GDD of
-type $72^{10}$, one point is added, and a projective plane $\PG(2,8)$ is placed on each group together with it.
-\item $S(2,9,801)$: the construction $D(11)$ of Section~\ref{sec:prelim} with $w=1$, which places $\AG(2,9)$ on
-each group together with the added point.\qedhere
+by Abel~\cite{Ab96} and Buratti~\cite{Bu95}. An explicit cyclic $S(2,9,433)$ is in Section~\ref{sec:433}.
+\item $S(2,9,721)$: Greig~\cite[Table~A.7]{Gr01} ($t=10$ in $A(9)$, by the construction with code~n
+in~\cite[Table~4.4]{Gr01}, with parameters $m=n=1$). A construction is also written out
+in~\cite[Lemma~5]{KH26}: $\AG(2,9)$ minus a point is inflated by a $\TD(9,9)$ to a $9$-GDD of type $72^{10}$, one point is added, and a
+projective plane $\PG(2,8)$ is placed on each group together with it.
+\item $S(2,9,801)$: Greig~\cite{Gr01} ($t=11$ in $C(9)$, hence in $B(9)$; see Tables~A.8 and~A.9 and
+Lemma~6.13 there), by the case $q=89$ of~\cite[Theorem~4.6]{Gr98}: a $9$-GDD of type $9^{89}$, whose groups are added as blocks
+(Section~\ref{sec:1521}). Alternatively, the construction $D(11)$ of Section~\ref{sec:prelim} with $w=1$ places
+$\AG(2,9)$ on each group together with the added point.
+\item $S(2,9,937)$: Greig~\cite[Lemma~6.5 and Table~A.7]{Gr01} ($t=13$ in $A(9)$), from the constructions of his
+earlier paper~\cite{Gr90}, which he describes as cyclic in the case of primes~\cite[Section~6]{Gr01}; $937$ is a
+prime. An explicit cyclic $S(2,9,937)$ is in Section~\ref{sec:433}.\qedhere
 \end{itemize}
 \end{proof}
 
@@ -441,6 +474,8 @@ blocks $64^jB_{433}$, $0\le j<6$, of a cyclic $S(2,9,433)$ are
 \end{align*}
 the thirteen base blocks $781^jB_{937}$, $0\le j<13$, give a cyclic $S(2,9,937)$, and the fourteen base blocks
 $670^jB_{1009}$, $0\le j<14$, a cyclic $S(2,9,1009)$. We checked the three difference families directly.
+According to Greig~\cite[Section~6 and Lemma~6.5]{Gr01}, a cyclic $S(2,9,937)$ was already given in~\cite{Gr90},
+which we have not seen (see Section~\ref{sec:six}); we do not know whether it is isomorphic to this one.
 
 \section{Remarks on the remaining orders}\label{sec:remarks}
 
@@ -450,7 +485,11 @@ $Q\ge404$, and then $8(9Q+A)+w\ge29105$, beyond the largest undecided order, $15
 Lemma~\ref{lem:T9}, including the case $A=0$ with a $\TD(9,Q)$ as master, and the construction $D(q)$ over the
 $57$ orders of Table~\ref{tab:open}, allowing as a filler any admissible order that is not in
 Table~\ref{tab:open}. The scan finds routes for $12$ orders, listed in Table~\ref{tab:scan}; each needs a
-$\TD(10,n)$, that is $N(n)\ge 8$, for some $n$ for which this is not known. The bounds in the table are the best
+$\TD(10,n)$, that is $N(n)\ge 8$, for some $n$ for which this is not known. The route $D(56)$ for $4401$ is
+Greig's construction BC with $m=6$, and Greig~\cite[Remark~4.13]{Gr01} already named a $\TD(10,56)$ among the
+transversal designs of possible future interest for that construction. His table of unknown transversal
+designs of special forms~\cite[Table~8.1]{Gr01} also lists three of the other masters, $\TD(10,55)$, $\TD(10,91)$
+and~$\TD(10,161)$. The bounds in the table are the best
 known to us, from the MOLS table of Miller, Abel, Valkov and Fraser~\cite{MAVF24}, which already includes the
 bounds of~\cite{AJS25}; the later improvements of~\cite{Ros26} do not change them. A $\TD(10,10)$
 does not exist, since $8$ MOLS of order $10$ would extend to a projective plane of order $10$, and there is
@@ -590,19 +629,62 @@ in~\cite{CFW17,WFW21,H25a,H25b,KH26} and the seven orders of Theorem~\ref{thm:ma
 \end{table}
 
 \section*{Acknowledgements}
-The author thanks A.~Kova\v{l} and I.~Hetman for checking version~1.0 of this note against the primary sources and
-with their own programs~\cite{Kov26,KH26b}. They rebuilt the systems $S(2,9,3241)$, $S(2,9,1449)$ and
+The author thanks A.~Kova\v{l} and I.~Hetman for checking versions~1.0 and~1.1 of this note against the primary
+sources and with their own programs~\cite{Kov26,KH26b,Kov26b}. They rebuilt the systems $S(2,9,3241)$, $S(2,9,1449)$ and
 $S(2,9,1521)$ from the data printed here. All three are Steiner systems, and the SHA-256 values of their block
 lists equal those in Section~\ref{sec:verify}. They checked the cyclic difference families of orders $433$ and
 $937$ as well. They pointed out that the correction in the addendum to~\cite{BZ98} applies to the order $1449$.
-They also pointed out that the proof of~\cite[Lemma~3.7]{Gr00} names Abel and Buratti for $433$ and $577$ together. They did not
-check Proposition~\ref{prop:9q} or the scan of Section~\ref{sec:scan}.
+They also pointed out that the proof of~\cite[Lemma~3.7]{Gr00} names Abel and Buratti for $433$ and $577$ together. In a
+second comment~\cite{Kov26b} they pointed out that~\cite[Remark~12.7]{Gr01} also names~\cite{DZ90}, that the
+orders $721$, $801$, $937$ and $1521$ are already listed as constructed in~\cite{Gr01}, and that $1449$ is
+counted in its Theorem~12.6. They confirmed that in Du's constructions of the four orders $13753$, $13833$,
+$13969$ and $15057$ the design of order $153$ enters only through his $S(2,9,1449)$, so that with the
+$S(2,9,1449)$ of~\cite{BZ98} as corrected in its addendum none of the ingredients uses it. With their own programs they also
+built Greig's $S(2,9,1521)$ from the data printed in~\cite{Gr98}. It has $32{,}110$ blocks, and under an
+$\F_3$-linear map from $\F_9$ to $\F_3^2$ its $21$ base blocks are those of Section~\ref{sec:1521}; they found
+that the same reading of Greig's data works for $19$ other rows of~\cite[Table~A.5]{Gr98}. They did not check
+Proposition~\ref{prop:9q} or the scan of Section~\ref{sec:scan}.
 
 \section*{Use of AI}
 The author used an AI system, Claude (by Anthropic), for choosing the problem, the literature search, the
 constructions and computer searches, all the programs (the checking programs included) and the checks, and the
 writing of the text and proofs. The data and programs are provided so that every result can be checked
 independently. The author takes responsibility for the content.
+
+\section*{Changes in version 1.2}
+Version~1.1 of this note, of 25 December 2026, is commit \texttt{79b319c} of the repository named in
+Section~\ref{sec:verify}. Version~1.2 takes into account the second comment~\cite{Kov26b} of Kova\v{l} and
+Hetman. The results, the block lists and the programs are unchanged. The changes are these.
+\begin{itemize}
+\item The abstract now says that Du gave the constructions of the four orders $13753$, $13833$, $13969$ and
+$15057$ in 1994, with an $S(2,9,1449)$ built from a flawed design of order~$153$, and that the recursion is also
+in~\cite{Gr01}, which Du cites as a preprint. It also says that the orders of the explicit systems were
+already known.
+\item The introduction now reports~\cite[Remark~12.7]{Gr01} more fully: it names~\cite{DZ90} together
+with~\cite{Du94}, says that Greig saw no way to correct the design of order~$153$ and that, according to him,
+these two papers contain no further valid designs, and gives his credit to~\cite{DZ90} for non-constant
+weightings. It now says, as Kova\v{l} and Hetman~\cite{Kov26b} do, that Du's own
+$S(2,9,1449)$ is not valid, and neither is his derivation of the four orders as written. It says
+where~\cite{Gr01} marks these four orders as unconstructed and that they are still open there, and it reports
+that Kova\v{l} and Hetman confirmed that no other ingredient uses the design of order~$153$. It says that every
+filler of these four orders, and the recursion, are already in~\cite{Gr01}, a paper that Du cites as a
+preprint. The guess of version~1.1 about why
+Greig left these orders open is removed. The introduction also says that we have not seen~\cite{DZ90}
+and~\cite{Gr90}.
+\item Section~\ref{sec:prelim} now says that every instance of the recursion is one of Greig's seven
+constructions in~\cite[Table~4.4]{Gr01}, and every instance of~$D(q)$ one of his constructions Ba, BB and BC
+in~\cite[Table~4.6]{Gr01}. Where it identifies the recursion with a case of~\cite[Lemma~3.8]{Du94}, it now
+also states the condition $u\ge1$.
+\item The proof of Theorem~\ref{thm:main} now also cites~\cite{Gr01}, which lists the systems $S(2,9,721)$,
+$S(2,9,801)$, $S(2,9,937)$ and $S(2,9,1521)$ as constructed, and it cites the case $q=89$
+of~\cite[Theorem~4.6]{Gr98} for $801$. The system $S(2,9,937)$ now has its own item, which says that, according to
+Greig, a cyclic $S(2,9,937)$ was given in~\cite{Gr90}; Section~\ref{sec:433} now says the same.
+\item Section~\ref{sec:scan} now says that the route $D(56)$ for $4401$ is Greig's construction BC, for
+which~\cite[Remark~4.13]{Gr01} already named a $\TD(10,56)$, and that~\cite[Table~8.1]{Gr01} lists
+$\TD(10,55)$, $\TD(10,91)$ and $\TD(10,161)$ as unknown.
+\item The acknowledgements now cover the second comment, and the bibliography adds~\cite{DZ90}, \cite{Gr90}
+and~\cite{Kov26b}.
+\end{itemize}
 
 \section*{Changes in version 1.1}
 Version~1.0 of this note, of 24 December 2026, is commit \texttt{402d87c} of the repository named in
@@ -648,6 +730,11 @@ Chapman \& Hall/CRC, Boca Raton, 2007, doi:10.1201/9781420010541.
 Appl.} \textbf{50} (2018), 391--405, doi:10.1016/j.ffa.2017.12.011; arXiv:1702.07500.
 \bibitem{Du94} B.~Du, A few more BIBDs with $k=8$ or $9$, \emph{Australas. J. Combin.} \textbf{10} (1994),
 245--249.
+\bibitem{DZ90} B.~Du and L.~Zhu, On the existence of $(v,8,1)$-BIBD, in: W.~D. Wallis et al.\ (eds.),
+\emph{Combinatorial Designs and Applications}, Lecture Notes in Pure and Appl. Math.~126, Marcel Dekker, New
+York, 1990, 33--57.
+\bibitem{Gr90} M.~Greig, Some balanced incomplete block design constructions, \emph{Congr. Numer.} \textbf{77}
+(1990), 121--134.
 \bibitem{Gr98} M.~Greig, Some group divisible design constructions, \emph{J. Combin. Math. Combin. Comput.}
 \textbf{27} (1998), 33--52,
 \url{https://combinatorialpress.com/jcmcc-articles/volume-027/some-group-divisible-design-constructions/}.
@@ -666,6 +753,8 @@ small parameters, \emph{J. Algebra Comb. Discrete Struct. Appl.} \textbf{13} (20
 doi:10.13069/jacodesmath.v13i1.389.
 \bibitem{Kov26} A.~Kova\v{l}, comment on issue~\#1 of the repository Ihromant/math-utils on GitHub,
 24 December 2026, \url{https://github.com/Ihromant/math-utils/issues/1}.
+\bibitem{Kov26b} A.~Kova\v{l}, second comment on issue~\#1 of the repository Ihromant/math-utils on GitHub,
+26 December 2026, \url{https://github.com/Ihromant/math-utils/issues/1#issuecomment-8105037609}.
 \bibitem{KH26} A.~Kova\v{l} and I.~Hetman, Twenty-two Steiner systems $S(2,8,v)$ and $S(2,9,v)$ from recent
 designs, preprint and dataset, version~1.0, Zenodo, 13 December 2026, doi:10.5281/zenodo.25137352.
 \bibitem{KH26b} A.~Kova\v{l} and I.~Hetman, Twenty-four Steiner systems $S(2,8,v)$ and $S(2,9,v)$ from recent

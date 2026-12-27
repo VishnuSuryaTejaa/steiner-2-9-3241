@@ -1,9 +1,9 @@
 # A cyclic Steiner system S(2,9,3241), and six further orders for block size 9 that follow from known designs
 
 A note with its data and programs, by Vishnu Surya Teja Veeraganti (ORCID iD: https://orcid.org/0009-0009-0493-2765).
-Version 1.1, 25 December 2026. Version 1.0, of 24 December 2026, is commit 402d87c (tag `v1.0`); the changes are listed at the end of the note.
+Version 1.2, 27 December 2026. Version 1.1, of 25 December 2026, is commit 79b319c (tag `v1.1`), and version 1.0, of 24 December 2026, is commit 402d87c (tag `v1.0`); the changes are listed at the end of the note.
 
-- [`note/main.pdf`](note/main.pdf): the note (11 pages). Its LaTeX source is [`note/main.tex`](note/main.tex).
+- [`note/main.pdf`](note/main.pdf): the note (13 pages). Its LaTeX source is [`note/main.tex`](note/main.tex).
 - [`package/`](package/): the block lists, the base blocks, the construction, checking and search programs, and
   `reproduce.sh`, which runs every check in Section 7 of the note except the check of Rosin's published files.
   See [`package/README.md`](package/README.md).
@@ -15,10 +15,12 @@ Version 1.1, 25 December 2026. Version 1.0, of 24 December 2026, is commit 402d8
   size 9, and to the author's knowledge no S(2,9,3241) was known before.
 - Six further orders on that list, 4321, 6913, 13753, 13833, 13969 and 15057, follow from designs and recursions
   already in the literature: an S(2,9,1449) from the construction of Buratti and Zuanni (1998) with the
-  correction in their addendum (2000), checked by Kovaľ and Hetman; the S(2,9,1521) of Greig (1998); a known cyclic S(2,9,433);
+  correction in their addendum (2000), checked by Kovaľ and Hetman; the S(2,9,1521) of Greig (1998); the
+  S(2,9,721), S(2,9,801) and S(2,9,937), which Greig (2001) already lists as constructed; a known cyclic S(2,9,433);
   and known transversal designs. Kovaľ and Hetman have since built S(2,9,4321) and S(2,9,6913) explicitly
   (version 1.1 of their record, doi:10.5281/zenodo.25601105).
-- Explicit systems S(2,9,1449), S(2,9,433) and S(2,9,937), and a check of Greig's S(2,9,1521).
+- Explicit systems S(2,9,1449), S(2,9,433) and S(2,9,937), of orders for which systems were already known, and
+  a check of Greig's S(2,9,1521).
 - To the author's knowledge, 57 orders remain undecided for block size 9 (Table 3 of the note).
 
 ## Checking the results
@@ -33,7 +35,11 @@ stops with an error if a check fails, and two deliberately altered copies print 
 
 Kovaľ and Hetman rebuilt S(2,9,3241), S(2,9,1449) and S(2,9,1521) from the data printed in the note with their
 own programs. The SHA-256 values of their block lists equal those in the note (the comment of A. Kovaľ of 24
-December 2026 on https://github.com/Ihromant/math-utils/issues/1).
+December 2026 on https://github.com/Ihromant/math-utils/issues/1). In a second comment, of 26 December 2026,
+they pointed out that Greig (2001) already lists the orders 721, 801, 937 and 1521 as constructed and counts
+1449 as settled. They also confirmed that the flawed design of order 153 enters Du's 1994 constructions of the
+four larger orders only through his S(2,9,1449), and they built Greig's S(2,9,1521) with their own programs
+from the data printed in Greig (1998). Version 1.2 of the note credits all of this.
 
 ## Use of AI
 
